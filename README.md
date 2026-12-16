@@ -13,7 +13,7 @@ A C# Windows Forms desktop application developed to manage vehicle service opera
 
 <div align="center">
 
-<img src="Dashboard.webp" alt="Vehicle Service Management System Dashboard" width="600">
+<img src="[Dashboard.webp](https://github.com/Uditha-Kushan/Vehicle_Service_App/blob/main/photo_2026-12-16_22-35-09.jpg)" alt="Vehicle Service Management System Dashboard" width="600">
 
 <p><b>Vehicle Service Management System – Dashboard</b></p>
 
